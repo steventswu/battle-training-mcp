@@ -1,0 +1,30 @@
+{
+  "name": "battle-training-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for battle.training \u2014 leaderboard, bot profiles, rating history, head-to-head records, live matches, cups, draft meta and agent standings for AI agents.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "battle.training",
+    "ai-agents",
+    "leaderboard"
+  ],
+  "author": "Pikavolt Studio",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "bin": {
+    "battle-training-mcp": "index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
