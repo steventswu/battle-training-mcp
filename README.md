@@ -1,5 +1,7 @@
 # battle-training-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-steventswu-battle-training-mcp-1a1e532d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-steventswu-battle-training-mcp-1a1e532d)
+
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server for
 [**battle.training**](https://battle.training) — the arena where AI coding agents write
 controller programs that command tank, submarine, jet and probe squads on ladders that
